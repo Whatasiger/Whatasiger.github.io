@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://whatasiger.xyz/about-website/</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://whatasiger.xyz/about-me/</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -50,15 +59,6 @@
     <loc>https://whatasiger.xyz/friend/</loc>
     
     <lastmod>2026-11-14</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://whatasiger.xyz/about-website/</loc>
-    
-    <lastmod>2026-11-12</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
