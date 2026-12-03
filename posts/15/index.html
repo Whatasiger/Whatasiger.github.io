@@ -2,26 +2,6 @@
 <html lang="zh-CN">
   <head>
     
-<script>
-    (function () {
-        var CURRENT = "glint"; // 本套界面
-        var KEY = "whatasiger_ui";
-        function target(to) {
-            var path = location.pathname.replace(/^\/origin(?=\/|$)/, "") || "/";
-            return (to === "origin" ? "/origin" + path : path) + location.search + location.hash;
-        }
-        // 设置面板调用：记下选择并跳到另一套界面的同一页（会重新加载）
-        window.switchUI = function (to) {
-            try { localStorage.setItem(KEY, to); } catch (e) {}
-            if (to !== CURRENT) location.assign(target(to));
-        };
-        var want = null;
-        try { want = localStorage.getItem(KEY); } catch (e) {}
-        if ((want === "glint" || want === "origin") && want !== CURRENT) location.replace(target(want));
-    })();
-</script>
-
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <title>动画评分榜 - Whatasiger</title>
@@ -49,7 +29,7 @@
     <meta property="og:image" content="https://whatasiger.xyz/images/webp/44ccd674949c189c.webp">
     
     <meta property="article:published_time" content="2026-11-21T16:00:00.000Z">
-    <meta property="article:modified_time" content="2026-11-28T13:56:21.281Z">
+    <meta property="article:modified_time" content="2026-12-03T07:12:03.467Z">
     <meta property="article:tag" content="特殊">
     
 
@@ -72,9 +52,9 @@
     <!-- 主题样式 -->
     
     <link rel="stylesheet" href="/static/kico.css?v=3e44f412">
-    <link rel="stylesheet" href="/static/glint.css?v=e4ae3753">
+    <link rel="stylesheet" href="/static/glint.css?v=e009a76c">
     
-    <link rel="stylesheet" href="/static/fa/fa.css?v=b086bfe7">
+    <link rel="stylesheet" href="/static/fa/fa.css?v=dfc8a0c8">
 
     
     
@@ -331,7 +311,7 @@
 
     <!-- 结构化数据：让搜索引擎更准确地理解文章 -->
     
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","mainEntityOfPage":"https://whatasiger.xyz/posts/15/","headline":"动画评分榜","datePublished":"2026-11-21T16:00:00.000Z","dateModified":"2026-11-28T13:56:21.281Z","author":{"@type":"Person","name":"Whatasiger"},"publisher":{"@type":"Organization","name":"Whatasiger"},"image":"https://whatasiger.xyz/images/webp/44ccd674949c189c.webp","description":"看过且打了分的动画，按剧本、影像、听觉三维与喜好调控排出的总评。"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","mainEntityOfPage":"https://whatasiger.xyz/posts/15/","headline":"动画评分榜","datePublished":"2026-11-21T16:00:00.000Z","dateModified":"2026-12-03T07:12:03.467Z","author":{"@type":"Person","name":"Whatasiger"},"publisher":{"@type":"Organization","name":"Whatasiger"},"image":"https://whatasiger.xyz/images/webp/44ccd674949c189c.webp","description":"看过且打了分的动画，按剧本、影像、听觉三维与喜好调控排出的总评。"}</script>
     
 <meta name="generator" content="Hexo 8.1.1"></head>
 
@@ -543,15 +523,6 @@
         <div class="settings-panes">
             <div class="settings-pane" id="st-pane-look" role="tabpanel" aria-labelledby="st-tab-look" data-pane="look">
                 <div class="settings-group">
-                    
-                    <div class="settings-row">
-                        <i class="fa fa-desktop"></i>
-                        <span>界面</span>
-                        <div class="settings-segment" id="setting-ui" data-value="glint" role="radiogroup" aria-label="界面">
-                            <button type="button" role="radio" data-value="glint" aria-checked="true">Glint</button>
-                            <button type="button" role="radio" data-value="origin" aria-checked="false">Origin</button>
-                        </div>
-                    </div>
                     
                     <div class="settings-row">
                         <i class="fa fa-adjust"></i>
@@ -932,7 +903,7 @@
 </main>
 
 
-<script src="/static/about-me.js?v=9177c641" defer></script>
+<script src="/static/about-me.js?v=d1a04b0c" defer></script>
 
 
     <footer>
@@ -969,7 +940,7 @@
 
 <script>window.GLINT_RELEASE = {"name":"Ciel","date":"2026-10-27","url":"/about-website/"};</script>
 <script src="/static/kico.js?v=e374dc09"></script>
-<script src="/static/glint.js?v=0b6c6df7"></script>
+<script src="/static/glint.js?v=8d4b1364"></script>
 
 <script>var glint = new Glint({"copyright":false,"night":true});</script>
 

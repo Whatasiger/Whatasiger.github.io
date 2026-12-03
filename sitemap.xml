@@ -2,18 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://whatasiger.xyz/posts/15/</loc>
+    <loc>https://whatasiger.xyz/about-me/</loc>
     
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>https://whatasiger.xyz/about-me/</loc>
+    <loc>https://whatasiger.xyz/posts/15/</loc>
     
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

@@ -2,26 +2,6 @@
 <html lang="zh-CN">
   <head>
     
-<script>
-    (function () {
-        var CURRENT = "glint"; // 本套界面
-        var KEY = "whatasiger_ui";
-        function target(to) {
-            var path = location.pathname.replace(/^\/origin(?=\/|$)/, "") || "/";
-            return (to === "origin" ? "/origin" + path : path) + location.search + location.hash;
-        }
-        // 设置面板调用：记下选择并跳到另一套界面的同一页（会重新加载）
-        window.switchUI = function (to) {
-            try { localStorage.setItem(KEY, to); } catch (e) {}
-            if (to !== CURRENT) location.assign(target(to));
-        };
-        var want = null;
-        try { want = localStorage.getItem(KEY); } catch (e) {}
-        if ((want === "glint" || want === "origin") && want !== CURRENT) location.replace(target(want));
-    })();
-</script>
-
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <title>友情链接 - Whatasiger</title>
@@ -68,9 +48,9 @@
     <!-- 主题样式 -->
     
     <link rel="stylesheet" href="/static/kico.css?v=3e44f412">
-    <link rel="stylesheet" href="/static/glint.css?v=e4ae3753">
+    <link rel="stylesheet" href="/static/glint.css?v=e009a76c">
     
-    <link rel="stylesheet" href="/static/fa/fa.css?v=b086bfe7">
+    <link rel="stylesheet" href="/static/fa/fa.css?v=dfc8a0c8">
 
     
     
@@ -429,15 +409,6 @@
         <div class="settings-panes">
             <div class="settings-pane" id="st-pane-look" role="tabpanel" aria-labelledby="st-tab-look" data-pane="look">
                 <div class="settings-group">
-                    
-                    <div class="settings-row">
-                        <i class="fa fa-desktop"></i>
-                        <span>界面</span>
-                        <div class="settings-segment" id="setting-ui" data-value="glint" role="radiogroup" aria-label="界面">
-                            <button type="button" role="radio" data-value="glint" aria-checked="true">Glint</button>
-                            <button type="button" role="radio" data-value="origin" aria-checked="false">Origin</button>
-                        </div>
-                    </div>
                     
                     <div class="settings-row">
                         <i class="fa fa-adjust"></i>
@@ -807,7 +778,7 @@
 
 <script>window.GLINT_RELEASE = {"name":"Ciel","date":"2026-10-27","url":"/about-website/"};</script>
 <script src="/static/kico.js?v=e374dc09"></script>
-<script src="/static/glint.js?v=0b6c6df7"></script>
+<script src="/static/glint.js?v=8d4b1364"></script>
 
 <script>var glint = new Glint({"copyright":false,"night":true});</script>
 
