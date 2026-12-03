@@ -4434,4 +4434,13 @@
         <tag>小说</tag>
       </tags>
   </entry>
+  <entry>
+    <title>动画评分榜</title>
+    <url>/origin/posts/15/</url>
+    <content><![CDATA[<div class="am-slot" data-am-slot="anime_rank"></div>
+]]></content>
+      <tags>
+        <tag>特殊</tag>
+      </tags>
+  </entry>
 </search>

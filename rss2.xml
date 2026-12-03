@@ -7,9 +7,20 @@
     <description>愉悦的白糖</description>
     <language>zh-CN</language>
     <copyright>All rights reserved 2026, Whatasiger</copyright>
-    <lastBuildDate>Sat, 21 Nov 2026 11:03:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 13:56:21 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <atom:link href="https://whatasiger.xyz/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>动画评分榜</title>
+      <link>https://whatasiger.xyz/posts/15/</link>
+      <description>看过且打了分的动画，按剧本、影像、听觉三维与喜好调控排出的总评。</description>
+      <author>Whatasiger</author>
+      <category domain="https://whatasiger.xyz/tags/%E7%89%B9%E6%AE%8A/">特殊</category>
+      <pubDate>Sat, 21 Nov 2026 16:00:00 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<div class="am-slot" data-am-slot="anime_rank"></div>]]>
+      </content:encoded>
+    </item>
     <item>
       <title>『树上的X爵』</title>
       <link>https://whatasiger.xyz/posts/14/</link>
