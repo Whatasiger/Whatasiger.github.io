@@ -1,0 +1,10 @@
+@font-face {
+    font-family: "Baihua Ink";
+    src: url("ink.woff2") format("woff2");
+    font-display: swap;
+}
+@font-face {
+    font-family: "Baihua Text";
+    src: url("text.woff2") format("woff2");
+    font-display: swap;
+}
