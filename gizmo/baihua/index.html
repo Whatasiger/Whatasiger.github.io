@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#faf9f9">
+    <title>白花 · Gizmo | Whatasiger</title>
+    <link rel="preload" href="ink.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="text.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="fonts.css">
+    <style>
+        html { scrollbar-gutter: stable; background: #faf9f9; }
+        body {
+            margin: 0;
+            color: #272428;
+            background: #faf9f9;
+            font: 15px/1.9 system-ui, sans-serif;
+            letter-spacing: .12em;
+        }
+        main {
+            min-height: 100svh;
+            overflow: clip;
+            display: grid;
+            align-items: center;
+            position: relative;
+            isolation: isolate;
+        }
+        img {
+            position: absolute;
+            z-index: -1;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: 63% 55%;
+            mask-image: linear-gradient(90deg, #0004, #0004 35%, black 57%, black 92%, transparent);
+        }
+        a {
+            position: absolute;
+            z-index: 1;
+            left: 5vw;
+            top: 4vh;
+            padding: .6em;
+            color: inherit;
+            text-decoration: none;
+        }
+        a:hover { text-decoration: underline; text-underline-offset: .4em; }
+        section {
+            padding: 5rem 0 3rem 7vw;
+            width: 44vw;
+            font: 400 clamp(1.05rem, 1.42vw, 1.65rem)/1.85 "Baihua Text", KaiTi, serif;
+            letter-spacing: .025em;
+        }
+        h1 {
+            width: fit-content;
+            font: 400 clamp(5rem, min(10vw, 18svh), 11rem)/1.05 "Baihua Ink", STXingkai, cursive;
+            letter-spacing: .14em;
+            transform: rotate(-6deg);
+            margin: 0 0 .32em;
+        }
+        p {
+            margin: 0;
+            font-size: clamp(.94rem, 1.23vw, 1.375rem);
+            line-height: 2.05;
+            letter-spacing: .05em;
+            text-wrap: balance;
+        }
+        .status { color: #843339; margin-top: 2em; display: flex; align-items: center; gap: 1em; letter-spacing: .18em; }
+        .status::before { content: ""; width: 3em; border-top: 1px solid; }
+        @media (max-aspect-ratio: 6/5), (max-width: 800px) {
+            main { display: block; }
+            img {
+                display: block;
+                position: static;
+                height: clamp(12rem, 38svh, 65vw);
+                object-position: 75% center;
+                mask-image: linear-gradient(transparent, black 22%, black 80%, transparent);
+            }
+            section { width: auto; padding: 0 7vw 2rem; margin-top: -3rem; position: relative; }
+            h1 { font-size: clamp(4.7rem, 17vw, 7rem); margin-bottom: .24em; }
+            .status { margin-top: 1.25em; }
+        }
+        @media (min-width: 370px) and (max-width: 540px) {
+            p span { display: block; }
+        }
+        @media (max-height: 620px) {
+            section { padding-bottom: 1rem; }
+            p { line-height: 1.9; }
+            .status { margin-top: 1em; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <a href="../">← Gizmo</a>
+        <img src="cover.webp" alt="白花深处一片漆黑，花蕊末端悬着一滴暗红色的露珠。">
+        <section>
+            <h1>白花</h1>
+            <p>那个东西的出现，<span>正巧赶上了我们准备各奔东西的时候。</span></p>
+            <p>似乎没有人在意它，大家都为了考试、<span>升学、暑假，忙得焦头烂额。</span></p>
+            <p>告别的那一天，我爬上天台。</p>
+            <p>抬头望去。</p>
+            <p>那仿佛一个巨大的休止符<span>悬置在我18岁的夏天。</span></p>
+            <small class="status">企划筹备中</small>
+        </section>
+    </main>
+</body>
+</html>

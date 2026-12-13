@@ -48,7 +48,7 @@
     <!-- 主题样式 -->
     
     <link rel="stylesheet" href="/static/kico.css?v=3e44f412">
-    <link rel="stylesheet" href="/static/glint.css?v=16d1eb3a">
+    <link rel="stylesheet" href="/static/glint.css?v=62ef2093">
     
     <link rel="stylesheet" href="/static/fa/fa.css?v=dfc8a0c8">
 
@@ -275,7 +275,7 @@
 
         // 2. 瞬间敲定日夜模式：本次浏览中点过日月按钮（sessionStorage theme-pick）就照它；否则按设置里的「日夜」
         //    （whatasiger_reader_settings.themeMode：dark 夜间，默认 / light 白天 / auto 跟随系统）。
-        //    结果仍写回 sessionStorage theme，一叶等独立页面照旧读它；手机地址栏颜色（theme-color）跟着换
+        //    结果仍写回 sessionStorage theme；手机地址栏颜色（theme-color）跟着换
         try {
             var themeMode = (savedSettings && savedSettings.themeMode) || "dark";
             var themePick = sessionStorage.getItem("theme-pick");
@@ -679,6 +679,9 @@
 </script>
 
     
+
+<link rel="stylesheet" href="/gizmo/baihua/fonts.css">
+
 <main>
     <div class="wrap min">
         <section class="gizmo-head">
@@ -706,18 +709,19 @@
             
                 
                     
-                    <a class="gizmo-card" href="/gizmo/yiye/">
-                        <span class="gizmo-card-icon" aria-hidden="true"><i class="fa fa-leaf"></i></span>
+                    <a class="gizmo-card has-cover" data-style="baihua" href="/gizmo/baihua/">
+                        <img class="gizmo-cover" src="/gizmo/baihua/cover.webp" alt="">
                         <span class="gizmo-card-text">
-                            <span class="gizmo-card-name">一叶</span>
-                            <span class="gizmo-card-desc">点水成涟，送一片叶子回到夕照里。十处水面，三十枚印记</span>
+                            <span class="gizmo-card-meta">
+                                
+                                <span class="gizmo-status">筹备中</span>
+                                
+                                
+                            </span>
+                            <span class="gizmo-card-name">白花</span>
+                            
+                            <span class="gizmo-action">查看企划<span aria-hidden="true">→</span></span>
                         </span>
-                        
-                        <span class="gizmo-card-meta">
-                            <span class="gizmo-card-type">小游戏</span>
-                            <time>2026-10-28</time>
-                        </span>
-                        
                     </a>
                 
             
@@ -741,7 +745,7 @@
 
 <script>window.GLINT_RELEASE = {"name":"Ciel","date":"2026-10-27","url":"/about-website/"};</script>
 <script src="/static/kico.js?v=e374dc09"></script>
-<script src="/static/glint.js?v=3ceda37c"></script>
+<script src="/static/glint.js?v=2aa47389"></script>
 
 <script>var glint = new Glint({"copyright":false,"night":true});</script>
 
